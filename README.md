@@ -188,3 +188,4 @@ For local development and browser-based testing, see the setup and testing docum
 - [Architecture](docs/architecture.md)
 - [Setup](docs/setup.md)
 - [Testing & Evidence](docs/testing.md)
+- [Live Demo](docs/DEMO.md)
